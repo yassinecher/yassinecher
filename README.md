@@ -18,6 +18,7 @@ I work across frontend development, backend architecture, databases, integration
 |---|---|
 | [NextRole](https://github.com/yassinecher/nextrole) | Career platform combining interview preparation, job discovery and professional coaching |
 | [Medianet Incubateur](https://github.com/yassinecher/Medianet_Incubateur) | Startup incubation platform built with Spring Boot services, Next.js applications and Python AI services |
+| [AppointmentEase](https://github.com/yassinecher/AppointmentEase) | Licence PFE: healthcare appointment management application built with Angular and Firebase |
 | [GamingGear Store](https://github.com/yassinecher/GamingGear-store) | Full-stack e-commerce application with product catalog, orders and PC hardware data |
 | [Oscar Recruitment — Frontend](https://github.com/yassinecher/OscarFrontend) | Angular recruitment frontend with job listings and candidate and employer workspaces |
 | [PC Parts Recommendation AI](https://github.com/yassinecher/PcPartsRecommendationAi) | Python and scikit-learn project for PC component recommendations |
@@ -26,6 +27,5 @@ I work across frontend development, backend architecture, databases, integration
 ## Find me
 
 - **Email:** yassinecherni9@gmail.com
-- **Phone:** +216 93 634 120
 - **LinkedIn:** [Yassine Cherni](https://www.linkedin.com/in/yassine-cherni-0545b8254/)
 - **Portfolio:** [View my portfolio](https://yassinecher.github.io/portfolio-3D/)
