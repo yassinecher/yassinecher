@@ -2,11 +2,11 @@
 
 Full-stack developer building web applications, backend systems and AI-enabled products.
 
-I work across frontend development, backend architecture, databases, integrations and deployment — from the first implementation to a running application.
+I work across frontend development, backend architecture, databases, integrations and deployment — from implementation to production delivery.
 
 ## Tech stack
 
-- **Backend:** Java, Spring Boot, Spring Security, Node.js, Express, Python
+- **Backend:** Java, Spring Boot, Node.js, Express, Python
 - **Frontend:** TypeScript, Angular, React, Next.js
 - **Data:** PostgreSQL, MySQL, Prisma
 - **Infrastructure:** Docker, Kubernetes, GitHub Actions, Jenkins, Nginx
@@ -16,15 +16,15 @@ I work across frontend development, backend architecture, databases, integration
 
 | Project | What it demonstrates |
 |---|---|
-| [NextRole](https://github.com/yassinecher/nextrole) | Career platform with AI-assisted workflows, coaching and a multi-service backend |
-| [Medianet Incubateur](https://github.com/yassinecher/Medianet_Incubateur) | Startup incubation platform with Spring Boot services, Next.js applications and AI features |
-| [GamingGear Store](https://github.com/yassinecher/GamingGear-store) | E-commerce domain, product catalog, orders and PC hardware data model |
-| [PC Parts Recommendation AI](https://github.com/yassinecher/PcPartsRecommendationAi) | Python, scikit-learn and KNN-based PC build recommendations |
-| [Batigo](https://github.com/yassinecher/batigo-client) | Angular construction project management frontend, with a [Spring Boot backend](https://github.com/yassinecher/batigo-backend) |
-| [Portfolio](https://yassinecher.github.io/) | Interactive portfolio and selected project case studies |
+| [NextRole](https://github.com/yassinecher/nextrole) | Career platform combining interview preparation, job discovery and professional coaching |
+| [Medianet Incubateur](https://github.com/yassinecher/Medianet_Incubateur) | Startup incubation platform built with Spring Boot services, Next.js applications and Python AI services |
+| [GamingGear Store](https://github.com/yassinecher/GamingGear-store) | Full-stack e-commerce application with product catalog, orders and PC hardware data |
+| [Oscar Recruitment — Frontend](https://github.com/yassinecher/OscarFrontend) | Angular recruitment frontend with job listings and candidate and employer workspaces |
+| [PC Parts Recommendation AI](https://github.com/yassinecher/PcPartsRecommendationAi) | Python and scikit-learn project for PC component recommendations |
+| [3D Portfolio](https://github.com/yassinecher/yassinecher.github.io) | Interactive developer portfolio built with React, Three.js and React Three Fiber |
 
 ## Find me
 
 - [GitHub](https://github.com/yassinecher)
 - [LinkedIn](https://www.linkedin.com/in/yassine-cherni-0545b8254/)
-- [Portfolio](https://yassinecher.github.io/)
+- [Portfolio](https://yassinecher.github.io/portfolio-3D/)
