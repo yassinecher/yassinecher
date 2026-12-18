@@ -25,6 +25,7 @@ I work across frontend development, backend architecture, databases, integration
 
 ## Find me
 
-- [GitHub](https://github.com/yassinecher)
-- [LinkedIn](https://www.linkedin.com/in/yassine-cherni-0545b8254/)
-- [Portfolio](https://yassinecher.github.io/portfolio-3D/)
+- **Email:** yassinecherni9@gmail.com
+- **Phone:** +216 93 634 120
+- **LinkedIn:** [Yassine Cherni](https://www.linkedin.com/in/yassine-cherni-0545b8254/)
+- **Portfolio:** [View my portfolio](https://yassinecher.github.io/portfolio-3D/)
